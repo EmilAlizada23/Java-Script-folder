@@ -1,0 +1,80 @@
+.container1 {
+    width: 1120px;
+    height: 43px;
+    position: relative;
+    margin-left: 250px;
+    margin-top: 30px;
+}
+#sekil1 {
+    width: 100px;
+    height: 43px;
+    position: absolute;
+    margin: 10px;
+}
+.head {
+    margin-left: 50px;
+
+}
+#but1 {
+    border: 0;
+    margin-left: 40px;
+}
+#but2 {
+    margin-left: 20px;
+    width: 120px;
+    height: 40px;
+    background-color: #1572D3;
+    border-radius: 10px;
+    border: 1px solid #1572D3;
+}
+.container__1_5 {
+    width: 100%;
+    height: 600px;
+    margin-top: 40px;
+    position: relative;
+}
+.container2 {
+    width: 390px;
+    height: 238px;
+    position: absolute;
+    margin-top: 50px;
+    margin-left: 162px;
+}
+#yazi__con__1 {
+    position: absolute;
+    font-size: 40px;
+    
+}
+#easily__yazi {
+    color: #1572D3;
+    position: absolute;
+}
+.foto {
+    width: 123px;
+    height: 36px;
+}
+#car {
+    width: 1048px;
+    height: 537px;
+    bottom: -260px;
+    left: 550px;
+    position: absolute;
+    
+}
+.font {
+    font-family: Arial, Helvetica, sans-serif;
+}
+#car2 {
+    width: 813px;
+    height: 359px;
+    margin-left: -181px;
+    margin-top: 200px;
+}
+#button__2342{
+    width: 181px;
+    height: 42px;
+    border-radius: 6px;
+    border: 1px;
+    background-color: aliceblue;
+    
+}
